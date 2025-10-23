@@ -1,0 +1,85 @@
+# -----------------------------
+# Node & package managers
+# -----------------------------
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# -----------------------------
+# Environment files
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# Test / Coverage / Caches
+# -----------------------------
+coverage/
+.nyc_output/
+.jest-cache/
+jest-cache/
+jest-stare/
+*.lcov
+.eslintcache
+
+# -----------------------------
+# Build artifacts & frameworks
+# -----------------------------
+dist/
+build/
+lib/
+.out/
+.next/
+.cache/
+.parcel-cache/
+.turbo/
+.swc/
+*.tsbuildinfo
+
+# -----------------------------
+# Temporary files
+# -----------------------------
+tmp/
+temp/
+*.tmp
+*.swp
+*.swo
+
+# -----------------------------
+# OS / Editor
+# -----------------------------
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.iml
+
+# -----------------------------
+# Contentful
+# -----------------------------
+.contentfulrc.json
+contentful-export*.json
+contentful-import*.json
+
+# -----------------------------
+# Generated sync outputs
+# NOTE: Remove this line if you prefer to version exported markdown.
+# -----------------------------
+contentful-sync/**/content.md
+
+# -----------------------------
+# Hosting
+# -----------------------------
+.netlify/
+.vercel/
+
+# -----------------------------
+# Misc
+# -----------------------------
+.sass-cache/
+.cache-loader/
+*.zip

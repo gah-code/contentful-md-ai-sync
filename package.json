@@ -1,0 +1,18 @@
+{
+  "name": "contentful-md-ai-sync",
+  "version": "0.1.1",
+  "description": "AI-assisted Contentful to Markdown sync pipeline",
+  "type": "module",
+  "scripts": {
+    "test": "MOCK_CONTENTFUL=true NODE_OPTIONS=--experimental-vm-modules jest --runInBand --config=jest.config.mjs --testPathIgnorePatterns=fetchExport.live.test.js",
+    "test:live": "LIVE_TEST=1 MOCK_CONTENTFUL=false NODE_OPTIONS=--experimental-vm-modules jest --runInBand --config=jest.config.mjs --testPathPattern=fetchExport.live.test.js"
+  },
+  "dependencies": {
+    "contentful": "^10.5.6",
+    "js-yaml": "^4.1.0"
+  },
+  "devDependencies": {
+    "dotenv": "^17.2.3",
+    "jest": "^29.7.0"
+  }
+}

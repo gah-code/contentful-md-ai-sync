@@ -1,0 +1,17 @@
+{
+  "sys": {
+    "id": "mock-homepageHero-id"
+  },
+  "fields": {
+    "kicker": "Frontend Without Limits",
+    "heading": "Building the Future of the Web",
+    "subhead": "Where creativity meets performance.",
+    "text": "Welcome to my digital playground where code meets design.",
+    "image": {
+      "sys": {
+        "id": "mock-image-id"
+      }
+    },
+    "links": []
+  }
+}
