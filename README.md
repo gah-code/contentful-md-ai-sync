@@ -1,5 +1,5 @@
 
-# AI Content Pipeline — Contentful → Markdown
+# AI Content Pipeline — Contentful Markdown
 
 ![Node](https://img.shields.io/badge/node-%3E%3D18.x-339933?logo=node.js)
 ![Jest](https://img.shields.io/badge/tests-Jest_29-99424f?logo=jest)
